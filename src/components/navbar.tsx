@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Button } from "./ui/button";
 import { HomeIcon, Sprout } from "lucide-react";
+import ModeToggle from "./ModeToggle";
 
 function Navbar() {
 
@@ -34,6 +35,7 @@ function Navbar() {
                 <span className="hidden lg:inline">Home</span>
               </Link>
             </Button>
+            <ModeToggle/>
 
           
           </div>
